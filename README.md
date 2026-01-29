@@ -1,4 +1,2 @@
-*Technical Specifications
+Another thing
 
-- specification 1;
-- specification 2.
